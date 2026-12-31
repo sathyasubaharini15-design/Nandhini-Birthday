@@ -204,7 +204,16 @@ window.addEventListener("hashchange", () => {
 const galleryDefinitions = {
   surprise: { grid: document.getElementById("surprise-grid"), count: document.getElementById("surprise-count") }
 };
-const memoryPhotos = Array.from({ length: 21 }, (_, index) => `assets/images/${index + 1}.jpeg`);
+const rootAssetLayout = window.birthdayRootAssetLayout === true;
+const memoryPhotos = Array.from({ length: 21 }, (_, index) => (
+  rootAssetLayout ? `${index + 1}.jpeg` : `assets/images/${index + 1}.jpeg`
+));
+const galleryImages = document.querySelectorAll(".gallery-image");
+galleryImages.forEach((image) => {
+  image.src = rootAssetLayout ? image.dataset.githubSrc : image.dataset.localSrc;
+});
+const quizSourcePath = document.getElementById("quiz-source-path");
+if (quizSourcePath) quizSourcePath.textContent = rootAssetLayout ? "script.js" : "js/script.js";
 const memoryFrame = document.getElementById("memory-frame");
 const memoryPhoto = document.getElementById("memory-photo");
 const memoryCount = document.getElementById("memories-count");
@@ -743,12 +752,13 @@ const playButton = document.getElementById("music-play");
 const pauseButton = document.getElementById("music-pause");
 const audioUpload = document.getElementById("audio-upload");
 const musicPlaylist = [
-  { fileName: "birthday audio 1.mp4", src: "assets/Audio/birthday%20audio%201.mp4" },
-  { fileName: "audio 2.mp4", src: "assets/Audio/audio%202.mp4" },
-  { fileName: "audio 3.mp4", src: "assets/Audio/audio%203.mp4" }
+  { fileName: "birthday audio 1.mp4", src: `${rootAssetLayout ? "" : "assets/Audio/"}birthday%20audio%201.mp4` },
+  { fileName: "audio 2.mp4", src: `${rootAssetLayout ? "" : "assets/Audio/"}audio%202.mp4` },
+  { fileName: "audio 3.mp4", src: `${rootAssetLayout ? "" : "assets/Audio/"}audio%203.mp4` }
 ];
 const bundledAudioMimeType = 'audio/mp4; codecs="mp4a.40.2"';
 let playlistIndex = 0;
+audio.src = musicPlaylist[playlistIndex].src;
 let customAudioSelected = false;
 let musicPlaybackRequest = 0;
 let hasStartedCurrentAudio = false;
