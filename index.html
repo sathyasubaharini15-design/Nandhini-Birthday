@@ -558,12 +558,17 @@
       </div>
       <div class="surprise-grid gallery-grid" id="surprise-grid" aria-label="Birthday video">
         <div class="gallery-video-frame">
-          <video class="gallery-video" controls preload="metadata" playsinline aria-label="A birthday video memory">
-            <source src="assets/Video/1.mp4" type="video/mp4">
+          <video id="surprise-gallery-video" class="gallery-video" data-local-src="assets/Video/1.mp4" data-github-src="1.mp4" controls preload="metadata" playsinline aria-label="A birthday video memory">
             Your browser does not support MP4 video playback.
           </video>
         </div>
       </div>
+      <script>
+        (() => {
+          const video = document.getElementById("surprise-gallery-video");
+          video.src = window.birthdayRootAssetLayout ? video.dataset.githubSrc : video.dataset.localSrc;
+        })();
+      </script>
       <div class="scene-navigation"><button class="text-button" data-go="special-letter">← Back</button><button class="button button-primary" data-go="final-surprise">Next: The finale <span>→</span></button></div>
     </section>
 
