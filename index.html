@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1430">
+  <meta name="description" content="A birthday surprise for Nandhini, made with love.">
+  <title>Happy Birthday, Nandhini! ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261231-module7-continuous-papers-v1">
+  <link rel="stylesheet" href="css/gift-panda.css?v=20261231-module3-panda-v1">
+  <link rel="stylesheet" href="css/surprise-gallery.css?v=20261231-module9-photo-gallery-v1">
+  <link rel="stylesheet" href="css/final-surprise.css?v=20261231-module10-finale-v2">
+  <link rel="stylesheet" href="css/special-letter.css?v=20261231-module8-letter-v5-container-visibility">
+  <link rel="stylesheet" href="css/birthday-effects.css?v=20261230-mixed-quiz">
+  <link rel="stylesheet" href="css/surprise-opening.css?v=20261231-opening-v1">
+</head>
+<body class="surprise-opening-active">
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#welcome" aria-label="Nandhini's birthday surprise home">
+      <span class="brand-mark">✦</span>
+      <span>for Nandhini</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open section menu" aria-expanded="false">☰</button>
+    <nav class="section-nav" id="section-nav" aria-label="Birthday surprise sections">
+      <button class="nav-link active" data-section="welcome">Welcome</button>
+      <button class="nav-link" data-section="memories">Memories</button>
+      <button class="nav-link" data-section="gift">Gift</button>
+      <button class="nav-link" data-section="secret-letter">Secret letter</button>
+      <button class="nav-link" data-section="quiz">Quiz</button>
+      <button class="nav-link" data-section="music">Music</button>
+      <button class="nav-link" data-section="cake">Cake</button>
+      <button class="nav-link" data-section="special-letter">Special letter</button>
+      <button class="nav-link" data-section="surprise-gallery">Gallery</button>
+      <button class="nav-link" data-section="final-surprise">Finale</button>
+    </nav>
+  </header>
+
+  <aside class="runtime-error" id="runtime-error" role="alert" hidden>
+    <span>A feature had a problem. The birthday website is still available; check the browser console for details.</span>
+  </aside>
+
+  <main>
+    <section class="scene surprise-opening-scene active" id="surprise-opening" aria-labelledby="surprise-opening-title">
+      <div class="surprise-opening-decor" aria-hidden="true">
+        <span class="surprise-opening-star surprise-opening-star-one">✦</span>
+        <span class="surprise-opening-star surprise-opening-star-two">✧</span>
+        <span class="surprise-opening-star surprise-opening-star-three">✦</span>
+        <span class="surprise-opening-heart surprise-opening-heart-one">♥</span>
+        <span class="surprise-opening-heart surprise-opening-heart-two">♡</span>
+        <span class="surprise-opening-sparkle surprise-opening-sparkle-one">✧</span>
+        <span class="surprise-opening-sparkle surprise-opening-sparkle-two">✦</span>
+      </div>
+      <div class="surprise-opening-content">
+        <p class="surprise-opening-eyebrow">A LITTLE SURPRISE FOR YOU...</p>
+        <h1 class="surprise-opening-title" id="surprise-opening-title">Hey Nandhini! 🥹❤️</h1>
+        <p class="surprise-opening-intro">Someone made something special just for you! 💗</p>
+        <p class="surprise-opening-question">Are you ready for your little surprise?</p>
+        <div class="surprise-opening-envelope" role="img" aria-label="A birthday envelope wrapped with a golden ribbon">
+          <span class="surprise-opening-envelope-paper"></span>
+          <span class="surprise-opening-envelope-back"></span>
+          <span class="surprise-opening-envelope-front"></span>
+          <span class="surprise-opening-envelope-flap"></span>
+          <span class="surprise-opening-envelope-ribbon-horizontal"></span>
+          <span class="surprise-opening-envelope-ribbon-vertical"></span>
+          <span class="surprise-opening-envelope-bow surprise-opening-envelope-bow-left"></span>
+          <span class="surprise-opening-envelope-bow surprise-opening-envelope-bow-right"></span>
+          <span class="surprise-opening-envelope-seal">♥</span>
+        </div>
+        <button class="button button-primary surprise-opening-button" type="button" data-go="welcome">
+          OPEN MY SURPRISE 🎁
+        </button>
+        <p class="surprise-opening-signoff">Made with endless love by your bestie! ♾️</p>
+      </div>
+    </section>
+
+    <section class="scene hero-scene" id="welcome" aria-labelledby="welcome-title">
+      <div class="hero-copy">
+        <h1 id="welcome-title">🎀 HAPPY BIRTHDAY<br><span class="hero-name">NANDHINI!</span> 🎂</h1>
+        <div class="welcome-wishes">
+          <p>Hey Nandhini! 🥹❤️</p>
+          <p>Today is all about YOU! ✨</p>
+          <p>A special day for a very special person.</p>
+          <p>May your life always be filled with happiness, love, success and beautiful memories. 💗</p>
+          <p>Keep smiling, keep shining and keep being the wonderful person you are! 🦋</p>
+          <p>You deserve all the happiness in the world! 🫂</p>
+          <p>Happy Birthday, My Bestie! ❤️</p>
+          <p>With lots of love,<br>Your Forever Friend! ♾️💕</p>
+        </div>
+        <button class="button button-primary" data-go="memories">Open Your Birthday Surprise <span aria-hidden="true">🎁</span></button>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="floaty balloon balloon-gold">♡</span>
+        <span class="floaty balloon balloon-lavender">✦</span>
+        <span class="floaty balloon balloon-lavender-deep">✧</span>
+        <span class="floaty heart heart-one">♥</span><span class="floaty heart heart-two">♥</span>
+        <span class="floaty star star-one">✦</span><span class="floaty star star-two">✧</span>
+        <div class="hero-orbit"><div class="orbit-sparkle">✧</div></div>
+        <div class="birthday-badge"><span>JAN</span><strong>03</strong><small>YOUR DAY</small></div>
+      </div>
+      <button class="scroll-hint" type="button" data-go="memories" aria-label="Scroll to celebrate and open birthday memories">SCROLL TO CELEBRATE <span aria-hidden="true">↓</span></button>
+    </section>
+
+    <section class="scene section-scene memories-scene" id="memories" aria-labelledby="memories-title">
+      <div class="gallery-doodles" aria-hidden="true">
+        <span class="gallery-heart gallery-heart-one">♡</span>
+        <span class="gallery-heart gallery-heart-two">♥</span>
+        <span class="gallery-heart gallery-heart-three">♡</span>
+        <span class="gallery-sparkle gallery-sparkle-one">✦</span>
+        <span class="gallery-sparkle gallery-sparkle-two">✧</span>
+        <span class="gallery-sparkle gallery-sparkle-three">✦</span>
+        <span class="gallery-butterfly gallery-butterfly-one">🦋</span>
+        <span class="gallery-butterfly gallery-butterfly-two">🦋</span>
+        <span class="memory-party-balloon memory-party-balloon-gold"></span>
+        <span class="memory-party-balloon memory-party-balloon-lavender"></span>
+        <span class="memory-party-balloon memory-party-balloon-gold memory-party-balloon-small"></span>
+        <span class="party-streamer party-streamer-one"></span>
+        <span class="party-streamer party-streamer-two"></span>
+        <span class="party-streamer party-streamer-three"></span>
+        <span class="party-confetti party-confetti-from-left party-confetti-one"></span>
+        <span class="party-confetti party-confetti-from-left party-confetti-two"></span>
+        <span class="party-confetti party-confetti-from-left party-confetti-three"></span>
+        <span class="party-confetti party-confetti-from-left party-confetti-four"></span>
+        <span class="party-confetti party-confetti-from-right party-confetti-five"></span>
+        <span class="party-confetti party-confetti-from-right party-confetti-six"></span>
+        <span class="party-confetti party-confetti-from-right party-confetti-seven"></span>
+        <span class="party-confetti party-confetti-from-right party-confetti-eight"></span>
+        <span class="party-cracker party-cracker-left">✺</span>
+        <span class="party-cracker party-cracker-right">✺</span>
+        <span class="party-cracker party-cracker-left-low">✺</span>
+        <span class="party-cracker party-cracker-right-high">✺</span>
+        <span class="party-flower party-flower-one">✿</span>
+        <span class="party-flower party-flower-two">✿</span>
+        <span class="party-flower party-flower-three">✿</span>
+        <span class="party-cake">🎂</span>
+        <span class="memory-glitter memory-glitter-one"></span>
+        <span class="memory-glitter memory-glitter-two"></span>
+        <span class="memory-glitter memory-glitter-three"></span>
+        <span class="memory-glitter memory-glitter-four"></span>
+        <span class="memory-glitter memory-glitter-five"></span>
+        <span class="memory-glitter memory-glitter-six"></span>
+      </div>
+      <div class="memory-side-party memory-side-party-left" aria-hidden="true">
+        <span class="side-party-balloon side-balloon-gold"></span>
+        <span class="side-party-balloon side-balloon-lavender"></span>
+        <span class="side-party-streamer"></span>
+        <span class="side-party-confetti side-confetti-one"></span>
+        <span class="side-party-confetti side-confetti-two"></span>
+        <span class="side-party-confetti side-confetti-three"></span>
+        <span class="side-party-star">✦</span>
+        <span class="side-party-burst">✺</span>
+        <span class="side-party-gift">🎁</span>
+      </div>
+      <div class="memory-side-party memory-side-party-right" aria-hidden="true">
+        <span class="side-party-balloon side-balloon-lavender"></span>
+        <span class="side-party-balloon side-balloon-gold"></span>
+        <span class="side-party-streamer"></span>
+        <span class="side-party-confetti side-confetti-one"></span>
+        <span class="side-party-confetti side-confetti-two"></span>
+        <span class="side-party-confetti side-confetti-three"></span>
+        <span class="side-party-star">✧</span>
+        <span class="side-party-burst">✺</span>
+        <span class="side-party-cake">🎂</span>
+      </div>
+      <div class="section-heading">
+        <p class="eyebrow">02 / THE GOOD OLD DAYS</p>
+        <h2 id="memories-title">Our little <em>moments</em></h2>
+        <p>One memory at a time, saved in our little album.</p>
+      </div>
+      <div class="memory-album" aria-label="Birthday memories slideshow">
+        <button class="memory-arrow" type="button" data-memory-step="-1" aria-label="Previous photo">←</button>
+        <figure class="memory-frame" id="memory-frame">
+          <img id="memory-photo" src="assets/images/1.jpeg" alt="Birthday memory 1 of 21">
+        </figure>
+        <button class="memory-arrow" type="button" data-memory-step="1" aria-label="Next photo">→</button>
+      </div>
+      <div class="memory-album-footer">
+        <span class="gallery-count" id="memories-count" aria-live="polite">1 / 21</span>
+      </div>
+      <div class="scene-navigation"><button class="text-button" data-go="welcome">← Back</button><button class="button button-primary" data-go="gift">Next: Open the gift <span>→</span></button></div>
+    </section>
+
+    <section class="scene section-scene gift-scene" id="gift" aria-labelledby="gift-title">
+      <div class="section-heading">
+        <p class="eyebrow">03 / SOMETHING JUST FOR YOU</p>
+        <h2 id="gift-title">A little <em>surprise</em></h2>
+        <p>Tap the gift to meet your panda teddy and reveal your letter.</p>
+      </div>
+      <button class="gift-stage" id="gift-box" aria-label="Open the birthday gift">
+        <span class="gift-spark gift-spark-one">✧</span><span class="gift-spark gift-spark-two">✦</span>
+        <span class="gift-box-art"><span class="gift-lid"><i></i></span><span class="gift-body"><i></i></span><span class="gift-bow"><i></i><i></i></span></span>
+        <span class="gift-tap" id="gift-tap">TAP TO OPEN</span>
+      </button>
+      <div class="gift-reveal" id="gift-reveal" aria-live="polite">
+        <span class="gift-reveal-doodle gift-doodle-one" aria-hidden="true">♡</span>
+        <span class="gift-reveal-doodle gift-doodle-two" aria-hidden="true">✦</span>
+        <span class="gift-reveal-doodle gift-doodle-three" aria-hidden="true">✧</span>
+        <div class="panda-stage" role="img" aria-label="A cute panda teddy bear wearing a golden bow">
+          <div class="panda-bear" aria-hidden="true">
+            <span class="panda-ear panda-ear-left"></span><span class="panda-ear panda-ear-right"></span>
+            <span class="panda-arm panda-arm-left"></span><span class="panda-arm panda-arm-right"></span>
+            <span class="panda-leg panda-leg-left"></span><span class="panda-leg panda-leg-right"></span>
+            <span class="panda-body"></span>
+            <span class="panda-head">
+              <span class="panda-eye-patch panda-eye-patch-left"><i></i></span>
+              <span class="panda-eye-patch panda-eye-patch-right"><i></i></span>
+              <span class="panda-nose"></span><span class="panda-smile"></span>
+              <span class="panda-cheek panda-cheek-left"></span><span class="panda-cheek panda-cheek-right"></span>
+            </span>
+            <span class="panda-bow"></span>
+          </div>
+          <span class="panda-shadow"></span>
+        </div>
+        <article class="gift-letter-card">
+          <p class="gift-letter-title">🎁 <strong>A Special Gift for You!</strong> ❤️</p>
+          <p>Hey My Dear Girl! 🥹💕</p>
+          <p>Your gift has already been ordered and received!</p>
+          <p>This little surprise is just a reminder that you are so special to me.</p>
+          <p>Lots of love,<br>Your Forever Bestie! ♾️❤️</p>
+        </article>
+      </div>
+      <div class="scene-navigation"><button class="text-button" data-go="memories">← Back</button><button class="button button-primary" data-go="secret-letter">Next: Secret letter <span>→</span></button></div>
+    </section>
+
+    <section class="scene section-scene letter-scene" id="secret-letter" aria-labelledby="secret-title">
+      <div class="section-heading">
+        <p class="eyebrow">04 / A NOTE FROM ME</p>
+        <h2 id="secret-title">A Secret Letter for You, <em>Nandhini!</em> ❤️</h2>
+        <p>Cut the ribbon, then open your secret letter.</p>
+      </div>
+      <div class="secret-letter-experience" id="secret-letter-experience">
+        <div class="secret-letter-atmosphere" aria-hidden="true">
+          <span class="secret-float secret-heart secret-heart-one">♡</span>
+          <span class="secret-float secret-heart secret-heart-two">♥</span>
+          <span class="secret-float secret-flower secret-flower-one">✿</span>
+          <span class="secret-float secret-flower secret-flower-two">✽</span>
+          <span class="secret-float secret-spark secret-spark-one">✦</span>
+          <span class="secret-float secret-spark secret-spark-two">✧</span>
+          <span class="secret-float secret-spark secret-spark-three">✦</span>
+        </div>
+        <div class="secret-envelope" id="secret-envelope" role="img" aria-label="A champagne-gold ribbon tied around a birthday envelope">
+          <span class="secret-envelope-back"></span>
+          <span class="secret-envelope-teaser">A NOTE FOR NANDHINI <b>♡</b></span>
+          <span class="secret-envelope-pocket"></span>
+          <span class="secret-envelope-flap"></span>
+          <span class="secret-ribbon-piece secret-ribbon-upper"></span>
+          <span class="secret-ribbon-piece secret-ribbon-lower"></span>
+          <span class="secret-bow"><i></i><i></i><b></b></span>
+          <span class="secret-seal">♡</span>
+        </div>
+        <div class="secret-letter-actions">
+          <button class="button button-primary secret-cut-button" id="cut-secret-ribbon">Cut the Ribbon ✂️</button>
+          <button class="button button-soft secret-open-button" id="open-secret-letter" hidden>Open Your Secret Letter 💌</button>
+        </div>
+        <article class="secret-letter-paper" id="secret-letter-content" aria-live="polite" aria-hidden="true" tabindex="-1">
+          <p>My Dearest Bestie! ❤️🫂</p>
+          <p>First of all, unakku enna sollanum-nu enakku theriyala. Because nee en life-la evlo important person-nu words-la explain panna mudiyadhu. 🥺💗</p>
+          <p>Nee enakku just oru friend mattum illa. Nee en happiness, en comfort zone, en strength, en smile, en support system, and most importantly, <strong>YOU ARE MY EVERYTHING!</strong> ❤️</p>
+          <p>En life-la neraya people vandhu pogalam. But un maari oru person kidaikkiradhu romba special. Nee en kooda irukkumbodhu enakku oru different feeling. Naan edhuvum hide pannama, en feelings-ah freely share pannura oru person nee dhaan. Un kitta pesumbodhu en mind konjam peaceful-ah aagum. 🫂</p>
+          <p>Naan happy-ah irukkumbodhu en kooda sirikkira, naan sad-ah irukkumbodhu enna console pannura, naan down-ah irukkumbodhu enakku courage kudukkira person nee. Sometimes enakku enna problem-nu enakke puriyadhu, but nee enna understand panna try pannuva. Adhu enakku romba special. 🥹</p>
+          <p>Unna naan en best friend-ah mattum paakala. Sometimes nee enakku second mother maari irukka. Enna care pannura, en feelings-ah understand pannura, enakku support-ah irukkira. Un care and affection enakku romba precious. 🥰❤️</p>
+          <p>Naan always strong-ah irukkanum-nu avasiyam illa. Sometimes naan weak-ah iruppen, sometimes sad-ah iruppen, sometimes silent-ah iruppen. Aana andha time-la enakku oru support venum. Andha support-ah nee kudukkura. Thank you for being there for me, even during my difficult moments. 💕</p>
+          <p>Same way, unakku eppovadhu kashtam vandha, nee down-ah feel panna, illa unakku yaaravadhu support venum-na, please remember one thing: <strong>I AM ALWAYS HERE FOR YOU!</strong> ❤️</p>
+          <p>Nee enna situation-la irundhalum, naan unna support pannuven. Nee edhu pannalum unakku encouragement kuduppen. Nee fail aana unakku courage kuduppen. Nee succeed aana un kooda happy-ah celebrate pannuven. Nee cry panna unakku comfort-ah iruppen. Nee smile panna un kooda naanum smile pannuven. 🫂</p>
+          <p>Unakku ellame share panna oru person venumna, naan iruppen. Unakku pesanum-na naan kekka iruppen. Unakku silent-ah irukkanum-na kooda un kooda iruppen. Nee eppovum alone illa. 💗</p>
+          <p>Namma rendu perukkum sometimes misunderstandings varalam, sandai varalam, pesama irukkalam. But adhellam namma friendship-ah change panna koodadhu. Because enakku namma bond romba important. Namma friendship eppovum ippadiye irukkanum-nu aasai. 🧿</p>
+          <p>I don't know future-la enna nadakkum, life namma rendu perayum enga kondu pogum-nu. But one thing I really wish is, namma friendship mattum eppovum change aagama irukkanum. Years pass aanaalum, namma memories and bond same-ah irukkanum. 🥹💞</p>
+          <p>Un happiness enakku important. Un dreams ellame achieve pannanum. Nee life-la romba successful-ah irukkanum. Unakku pidichadhellam kidaikkanum. Nee eppovum happy-ah smile pannitte irukkanum. And whenever life becomes difficult, remember that you have me. ❤️</p>
+          <p><strong>Thank you for being my best friend, my happiness, my comfort person, my second mother, and my everything.</strong></p>
+          <p>I may not express everything every day, but I genuinely love you and value you so much. Nee en life-la irukkuradhu itself enakku oru beautiful gift. 🎁</p>
+          <p><strong>Once again, Happy Birthday, my favourite human! 🎂❤️</strong></p>
+          <p>Stay happy, stay blessed, keep smiling always!</p>
+          <p><strong>Forever your bestie! ♾️🫂❤️</strong></p>
+        </article>
+      </div>
+      <div class="scene-navigation"><button class="text-button" data-go="gift">← Back</button><button class="button button-primary" data-go="quiz">Next: Friendship quiz <span>→</span></button></div>
+    </section>
+
+    <section class="scene section-scene quiz-scene" id="quiz" aria-labelledby="quiz-title">
+      <div class="section-heading">
+        <p class="eyebrow">05 / HOW WELL DO WE KNOW EACH OTHER?</p>
+        <h2 id="quiz-title">About Me <em>quiz</em></h2>
+        <p>Answer about me, then leave your bestie a little message.</p>
+      </div>
+      <div class="quiz-categories" role="group" aria-label="Quiz categories">
+        <button class="category-button active" data-category="aboutMe"><span>01</span> About Me <small>10 questions</small></button>
+        <button class="category-button" data-category="mixed"><span>02</span> Friendship Mixed <small>25 questions</small></button>
+      </div>
+      <div class="quiz-card" id="quiz-card">
+        <div class="quiz-meta"><span id="quiz-category-label">ABOUT ME</span><span id="quiz-progress-label">0 / 5 answered</span></div>
+        <div class="progress-track"><span id="quiz-progress"></span></div>
+        <div class="quiz-error" id="quiz-error" role="alert" hidden>
+          <span id="quiz-error-message">That question could not be displayed.</span>
+          <button class="button button-soft" id="quiz-error-retry" type="button">Retry question</button>
+        </div>
+        <div class="quiz-content" id="quiz-content">
+          <span class="quiz-number" id="quiz-number">QUESTION 01</span>
+          <h3 id="quiz-question">Your questions will appear here</h3>
+          <div class="quiz-options" id="quiz-options"></div>
+          <div class="quiz-feedback" id="quiz-feedback" role="status" hidden>
+            <span class="quiz-mascot" aria-hidden="true">
+              <span class="mascot-ear mascot-ear-left"></span><span class="mascot-ear mascot-ear-right"></span>
+              <span class="mascot-face"><i class="mascot-brow mascot-brow-left"></i><i class="mascot-brow mascot-brow-right"></i><i class="mascot-eye mascot-eye-left"></i><i class="mascot-eye mascot-eye-right"></i><i class="mascot-mouth"></i></span>
+              <span class="mascot-tear mascot-tear-left"></span><span class="mascot-tear mascot-tear-right"></span>
+              <span class="mascot-heart">♥</span>
+              <span class="mascot-kiss">💋</span><span class="mascot-sparkle">✦</span>
+            </span>
+            <span class="quiz-feedback-message" id="quiz-feedback-message"></span>
+          </div>
+          <div class="quiz-reflection" id="quiz-reflection" hidden>
+            <label for="quiz-reflection-answer">Type your answer just for your bestie 💌</label>
+            <textarea id="quiz-reflection-answer" rows="4" maxlength="1000" placeholder="Write from your heart..."></textarea>
+            <p class="quiz-reflection-feedback" id="quiz-reflection-feedback" aria-live="polite" hidden>Thank you for sharing that with me! 💗</p>
+          </div>
+          <p class="quiz-empty" id="quiz-empty">Add your questions and answer choices in <code>js/script.js</code> to play.</p>
+        </div>
+        <div class="quiz-result" id="quiz-result" aria-live="polite"><div class="quiz-result-hearts" aria-hidden="true"><span>♡</span><span>♥</span><span>✦</span><span>♡</span><span>✧</span></div><span class="quiz-result-star">✦</span><h3 id="quiz-result-title">Beautifully done!</h3><p id="quiz-result-copy"></p><button class="button button-soft" id="quiz-retry">Play this category again</button></div>
+        <div class="quiz-actions"><button class="button button-primary" id="quiz-next" disabled>Next question <span>→</span></button></div>
+      </div>
+      <div class="scene-navigation"><button class="text-button" data-go="secret-letter">← Back</button><button class="button button-primary" data-go="music">Next: Birthday music <span>→</span></button></div>
+    </section>
+
+    <section class="scene section-scene music-scene" id="music" aria-labelledby="music-title">
+      <div class="music-concert-effects" aria-hidden="true">
+        <span class="music-fx music-fx-heart music-fx-heart-one">♡</span>
+        <span class="music-fx music-fx-heart music-fx-heart-two">♥</span>
+        <span class="music-fx music-fx-star music-fx-star-one">✦</span>
+        <span class="music-fx music-fx-star music-fx-star-two">✧</span>
+        <span class="music-fx music-fx-balloon music-fx-balloon-one">🎈</span>
+        <span class="music-fx music-fx-balloon music-fx-balloon-two">🎈</span>
+        <span class="music-fx music-fx-balloon music-fx-balloon-three">🎈</span>
+        <span class="music-fx music-fx-confetti music-fx-confetti-one"></span>
+        <span class="music-fx music-fx-confetti music-fx-confetti-two"></span>
+        <span class="music-fx music-fx-confetti music-fx-confetti-three"></span>
+        <span class="music-fx music-fx-confetti music-fx-confetti-four"></span>
+        <span class="music-fx music-fx-ribbon music-fx-ribbon-one">〰</span>
+        <span class="music-fx music-fx-ribbon music-fx-ribbon-two">〰</span>
+        <span class="music-fx music-fx-popper music-fx-popper-one">🎉</span>
+        <span class="music-fx music-fx-popper music-fx-popper-two">🎊</span>
+        <span class="music-fx music-fx-firework music-fx-firework-one">✺</span>
+        <span class="music-fx music-fx-firework music-fx-firework-two">✦</span>
+        <div class="music-sparkle-transition" id="music-sparkle-transition">
+          <span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+        </div>
+      </div>
+      <div class="section-heading">
+        <p class="eyebrow">06 / PRESS PLAY</p>
+        <h2 id="music-title">A song for <em>your day</em></h2>
+        <p>Play Nandhini’s birthday playlist, or choose another audio file.</p>
+      </div>
+      <div class="music-card">
+        <div class="music-artwork">
+          <div class="vinyl" id="vinyl"><span>♡</span></div>
+          <div class="music-panda" aria-hidden="true"><span>🐼</span><i>♥</i></div>
+        </div>
+        <div class="music-info">
+          <span class="eyebrow">A BIRTHDAY CLASSIC</span>
+          <h3>Happy Birthday</h3>
+          <div class="music-equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <p class="music-track-number" id="music-track-number">Song 1 / 3</p>
+          <p id="music-status" aria-live="polite">birthday audio 1.mp4</p>
+        </div>
+        <div class="music-notes" aria-hidden="true"><span>♪</span><span>♫</span><span>♬</span><span>♪</span></div>
+        <div class="music-controls"><button class="button button-primary" id="music-play">▶ Play</button><button class="button button-soft" id="music-pause" disabled>Ⅱ Pause</button><label class="button button-soft file-picker">Choose audio file<input type="file" id="audio-upload" accept="audio/*,video/mp4,.mp4,.m4a"></label></div>
+        <audio id="birthday-audio" preload="none" src="assets/Audio/birthday%20audio%201.mp4"></audio>
+        <p class="soft-note">Choose an audio file from your device to play a different song.</p>
+      </div>
+      <div class="scene-navigation"><button class="text-button" data-go="quiz">← Back</button><button class="button button-primary" data-go="cake">Next: Make a wish <span>→</span></button></div>
+    </section>
+
+    <section class="scene section-scene cake-scene" id="cake" aria-labelledby="cake-title">
+      <div class="section-heading cake-heading">
+        <p class="eyebrow">07 / A LITTLE BIRTHDAY MAGIC</p>
+        <h2 id="cake-title">A wish, a slice, <em>and a hug</em></h2>
+        <p id="cake-message" aria-live="polite">Our panda friends have a birthday surprise for you, Nandhini!</p>
+      </div>
+      <div class="cake-party-stage" id="cake-party-stage" data-phase="ready" aria-label="Birthday cake celebration">
+        <div class="cake-spotlight" aria-hidden="true"></div>
+        <div class="cake-starfield" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i><i>·</i><i>✧</i><i>·</i><i>✦</i></div>
+        <div class="cake-balloons" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="cake-fireworks" aria-hidden="true"><i>✹</i><i>✧</i><i>✹</i></div>
+        <div class="cake-ribbons" aria-hidden="true"><i>〰</i><i>〰</i><i>♡</i></div>
+        <div class="cake-poppers" aria-hidden="true"><i>🎉</i><i>🎊</i></div>
+        <div class="cake-cannon cake-cannon--left" aria-hidden="true"><i class="cake-cannon-barrel"></i><b class="cake-cannon-base"></b><span class="cake-cannon-flash">✦</span><div class="cake-cannon-papers"><i>✦</i><i>◆</i><i>●</i><i>✿</i><i>♥</i><i>▪</i><i>✧</i><i>◆</i></div></div>
+        <div class="cake-cannon cake-cannon--right" aria-hidden="true"><i class="cake-cannon-barrel"></i><b class="cake-cannon-base"></b><span class="cake-cannon-flash">✦</span><div class="cake-cannon-papers"><i>✦</i><i>◆</i><i>●</i><i>✿</i><i>♥</i><i>▪</i><i>✧</i><i>◆</i></div></div>
+        <div class="cake-snow-spray cake-snow-spray--left" aria-hidden="true"><b></b><i>·</i><i>·</i><i>✧</i><i>·</i><i>·</i><i>✦</i><i>·</i><i>·</i></div>
+        <div class="cake-snow-spray cake-snow-spray--right" aria-hidden="true"><b></b><i>·</i><i>·</i><i>✧</i><i>·</i><i>·</i><i>✦</i><i>·</i><i>·</i></div>
+
+        <div class="cake-panda cake-panda--left" aria-label="A panda teddy wearing a birthday hat">
+          <span class="panda-party-hat"></span><span class="panda-ear panda-ear--left"></span><span class="panda-ear panda-ear--right"></span>
+          <span class="panda-head"><i class="panda-patch panda-patch--left"><b></b></i><i class="panda-patch panda-patch--right"><b></b></i><i class="panda-muzzle"></i><i class="panda-nose"></i><i class="panda-smile"></i><i class="panda-blush panda-blush--left"></i><i class="panda-blush panda-blush--right"></i></span>
+          <span class="panda-body"><i class="panda-arm panda-arm--left"></i><i class="panda-arm panda-arm--right"></i><i class="panda-belly"></i><i class="panda-leg panda-leg--left"></i><i class="panda-leg panda-leg--right"></i></span>
+          <span class="cake-panda-breath" aria-hidden="true"></span>
+          <span class="panda-heart" aria-hidden="true">♥</span>
+        </div>
+
+        <div class="birthday-cake" role="img" aria-label="Lavender, pink, cream and gold three-tier birthday cake">
+          <div class="cake-topper-stick" aria-hidden="true"></div>
+          <div class="cake-topper-sign" aria-label="HAPPY BIRTHDAY">HAPPY BIRTHDAY</div>
+          <div class="cake-candle-row" aria-label="Age 22 candles">
+            <i class="cake-number-candle" aria-label="2"><span class="cake-candle-wick"></span><b></b>2</i>
+            <i class="cake-number-candle" aria-label="2"><span class="cake-candle-wick"></span><b></b>2</i>
+          </div>
+          <div class="cake-tier cake-tier--bottom" aria-hidden="true">
+            <div class="cake-tier-main"><span class="cake-tier-decoration">✿ · ✧ · ✿ · ✧ · ✿</span></div>
+            <div class="cake-tier-slice"></div>
+          </div>
+          <div class="cake-tier cake-tier--middle" aria-hidden="true">
+            <div class="cake-tier-main"><span class="cake-tier-decoration">✿ · ✧ · ✿ · ✧ · ✿</span></div>
+            <div class="cake-tier-slice"></div>
+          </div>
+          <div class="cake-tier cake-tier--top" aria-hidden="true">
+            <div class="cake-tier-main"><span class="cake-tier-decoration">✿ · ✧ · ✿</span></div>
+            <div class="cake-tier-slice"></div>
+          </div>
+          <i class="cake-cut-line" aria-hidden="true"></i>
+          <div class="cake-plate" aria-hidden="true"></div>
+          <div class="cake-slice-top" aria-hidden="true"></div>
+          <div class="cake-knife" aria-hidden="true"><i></i><b></b></div>
+          <div class="cake-server" aria-hidden="true"><i></i><b></b></div>
+          <div class="cake-serving-plate" aria-hidden="true"></div>
+          <div class="cake-served-slice" aria-hidden="true"><i></i><b></b></div>
+          <div class="cake-sparkle-burst" aria-hidden="true">✦　✧　✦</div>
+        </div>
+
+        <div class="cake-panda cake-panda--right" aria-label="A panda teddy dancing beside the birthday cake">
+          <span class="panda-party-hat"></span><span class="panda-ear panda-ear--left"></span><span class="panda-ear panda-ear--right"></span>
+          <span class="panda-head"><i class="panda-patch panda-patch--left"><b></b></i><i class="panda-patch panda-patch--right"><b></b></i><i class="panda-muzzle"></i><i class="panda-nose"></i><i class="panda-smile"></i><i class="panda-blush panda-blush--left"></i><i class="panda-blush panda-blush--right"></i></span>
+          <span class="panda-body"><i class="panda-arm panda-arm--left"></i><i class="panda-arm panda-arm--right"></i><i class="panda-belly"></i><i class="panda-leg panda-leg--left"></i><i class="panda-leg panda-leg--right"></i></span>
+          <span class="panda-heart" aria-hidden="true">♥</span>
+        </div>
+      </div>
+      <div class="cake-controls" aria-label="Birthday cake actions">
+        <button class="button button-primary" id="cake-wish-button" type="button">Make a Wish! ✨</button>
+        <button class="button button-primary" id="cake-cut-button" type="button" hidden>Let's Cut the Cake! 🎂</button>
+        <button class="button button-primary" id="cake-celebrate-button" type="button" hidden>Celebrate with us! 🎉</button>
+      </div>
+      <div class="cake-birthday-reveal" id="cake-birthday-reveal" hidden aria-live="polite">
+        <div class="cake-final-effects" aria-hidden="true"><i>✦</i><i>♡</i><i>✧</i><i>♥</i><i>✹</i><i>✦</i><i>❀</i></div>
+        <div class="cake-final-fireworks" aria-hidden="true"><i>✹</i><i>✹</i><i>✺</i></div>
+        <div class="cake-final-confetti" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="cake-name-reveal" id="cake-name-reveal" aria-label="HAPPY BIRTHDAY NANDHINI! 🎂❤️"></p>
+        <p class="cake-hug-message">You Deserve All the Happiness in the World!<br>I Love You Soo Much Gurl &amp; I Am Always With You💗</p>
+        <span class="cake-hug-heart" aria-hidden="true">♡</span>
+      </div>
+      <div class="scene-navigation"><button class="text-button" data-go="music">← Back</button><button class="button button-primary" data-go="special-letter">Next: Special letter <span>→</span></button></div>
+    </section>
+
+    <section class="scene section-scene letter-scene special-scene" id="special-letter" aria-labelledby="special-title">
+      <div class="section-heading">
+        <p class="eyebrow">08 / FROM MY HEART</p>
+        <h2 id="special-title">💌 A Special Letter for You, <em>Nandhini!</em> 🎀❤️</h2>
+        <p>One envelope. One ribbon. A whole lot of love.</p>
+      </div>
+      <div class="special-letter-experience" id="special-letter-experience">
+        <div class="special-letter-spotlight" aria-hidden="true"></div>
+        <div class="special-letter-atmosphere" aria-hidden="true">
+          <i class="special-letter-spark special-letter-spark-one">✦</i>
+          <i class="special-letter-spark special-letter-spark-two">✧</i>
+          <i class="special-letter-spark special-letter-spark-three">✦</i>
+          <i class="special-letter-spark special-letter-spark-four">·</i>
+          <i class="special-letter-heart special-letter-heart-one">♡</i>
+          <i class="special-letter-heart special-letter-heart-two">♥</i>
+          <i class="special-letter-heart special-letter-heart-three">♡</i>
+          <i class="special-letter-petal special-letter-petal-one">❀</i>
+          <i class="special-letter-petal special-letter-petal-two">🌸</i>
+          <i class="special-letter-petal special-letter-petal-three">❀</i>
+          <i class="special-letter-petal special-letter-petal-four">🌸</i>
+        </div>
+        <div class="special-letter-envelope-wrap">
+          <div class="special-letter-envelope" id="special-envelope" role="img" aria-label="A champagne-gold ribbon wrapped around a birthday envelope">
+            <div class="special-letter-envelope-back"></div>
+            <div class="special-letter-envelope-flap"></div>
+            <div class="special-letter-envelope-inner"></div>
+            <div class="special-letter-envelope-front"></div>
+            <div class="special-letter-heart-seal" aria-label="Glowing heart seal">♥</div>
+            <div class="special-letter-ribbon special-letter-ribbon-vertical"></div>
+            <div class="special-letter-ribbon special-letter-ribbon-horizontal"></div>
+            <div class="special-letter-ribbon-piece special-letter-ribbon-piece-left"></div>
+            <div class="special-letter-ribbon-piece special-letter-ribbon-piece-right"></div>
+            <span class="special-letter-scissors" aria-hidden="true">✂</span>
+          </div>
+          <div class="special-letter-panda" aria-label="A cute panda presenting the letter">
+            <span class="special-letter-panda-ear special-letter-panda-ear-left"></span>
+            <span class="special-letter-panda-ear special-letter-panda-ear-right"></span>
+            <span class="special-letter-panda-head">
+              <i class="special-letter-panda-eye special-letter-panda-eye-left"></i>
+              <i class="special-letter-panda-eye special-letter-panda-eye-right"></i>
+              <i class="special-letter-panda-nose"></i>
+              <i class="special-letter-panda-smile"></i>
+            </span>
+            <span class="special-letter-panda-body">
+              <i class="special-letter-panda-arm special-letter-panda-arm-left"></i>
+              <i class="special-letter-panda-arm special-letter-panda-arm-right"></i>
+              <i class="special-letter-panda-belly"></i>
+            </span>
+            <span class="special-letter-panda-heart" aria-hidden="true">♥</span>
+          </div>
+        </div>
+        <div class="special-letter-actions">
+          <button class="button button-primary" id="special-letter-cut-button" type="button">Cut the Ribbon ✂️</button>
+          <button class="button button-primary" id="special-letter-open-button" type="button" hidden>Open Your Special Letter 💌</button>
+        </div>
+        <article class="special-letter-paper" id="special-letter-content" aria-live="polite" aria-hidden="true" tabindex="-1">
+          <header class="special-letter-paper-heading">
+            <span>💌 A Special Letter Just For You, My Bestie! 🎀❤️</span>
+          </header>
+          <p>Happiest Birthday to my favourite person! 🥳🎂❤️</p>
+          <p>Innaiku un special day! Un birthday-na enakkum romba special. Because indha world-la enakku ivlo happiness and comfort kudukkura oru beautiful person-oda birthday! 🥹💗</p>
+          <p>First, I wish you a life full of happiness, love, success and unlimited smiles. Un dreams ellame nijam aaganum. Nee aasai padradhu ellame unakku kidaikkanum. Life-la nee nenacha ella goals-um achieve pannanum. 🌸✨</p>
+          <p>I hope this new year of your life brings you beautiful opportunities, unforgettable memories and lots of reasons to smile. Unakku kashtamana days vida happy days adhigama irukkanum. ❤️</p>
+          <p><strong>Some promises from me to you! 🫂</strong></p>
+          <p>💕 Nee happy-ah irukkumbodhu un kooda celebrate panna naan iruppen.</p>
+          <p>💕 Nee sad-ah irukkumbodhu unakku comfort kudukka naan iruppen.</p>
+          <p>💕 Nee fail aana, again try panna encouragement kudukka naan iruppen.</p>
+          <p>💕 Nee success aana, un happiness-ah vida adhigama happy aaga naan iruppen.</p>
+          <p>💕 Nee eppovadhu lonely-ah feel panna, unakku naan irukken-nu nyabagam vechikko.</p>
+          <p>Namma innum neraya memories create pannanum. Neraya photos edukkanum, neraya sirikkanum, silly things pannanum, chinna chinna fights podanum, and again onna seranum. 😂💗</p>
+          <p>Future-la namma busy-ah aanaalum, life different directions-la ponaalum, namma friendship-ku time kudukkanum. Namma ippo share panra memories future-la beautiful memories-ah irukkanum. 🥹</p>
+          <p>One day namma old memories ellam thirumbi paathu, "Andha days evlo beautiful-ah irundhuchu!" nu sirikkanum. That's my wish! ♾️</p>
+          <p>And finally, one thing I want you to remember...</p>
+          <p><strong>You are special. You are loved. You deserve every beautiful thing in this world. Never doubt your worth.</strong> ❤️</p>
+          <p>Once again, Happy Birthday, my favourite human! 🎂🎉</p>
+          <p>Keep smiling, keep shining and never stop being you!</p>
+          <p><strong>Lots of love, hugs and endless friendship! 🫂💗</strong></p>
+          <p><strong>Forever yours, your bestie! ❤️♾️</strong></p>
+        </article>
+        <div class="special-letter-finale" id="special-letter-finale" aria-live="polite" hidden>
+          <span class="special-letter-finale-heart" aria-hidden="true">♥</span>
+          <strong>Forever yours, your bestie! ❤️♾️</strong>
+        </div>
+      </div>
+      <div class="scene-navigation"><button class="text-button" data-go="cake">← Back</button><button class="button button-primary" data-go="surprise-gallery">Next: More memories <span>→</span></button></div>
+    </section>
+
+    <section class="scene section-scene" id="surprise-gallery" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <p class="eyebrow">09 / MORE OF US</p>
+        <h2 id="gallery-title">The surprise <em>gallery</em></h2>
+        <p>Six favorite moments, gathered in one place.</p>
+      </div>
+      <div class="surprise-grid gallery-grid" id="surprise-grid" aria-label="Surprise photo gallery">
+        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="0" aria-label="Open photo 1 of 6">
+          <img class="gallery-image" src="images/1.jpeg" alt="Two friends taking a selfie with a heart filter" loading="lazy" decoding="async">
+          <span class="photo-caption gallery-caption">Our favorite kind of day</span>
+        </button>
+        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="1" aria-label="Open photo 2 of 6">
+          <img class="gallery-image" src="images/2.jpeg" alt="Two friends taking a selfie with a playful bubble filter" loading="lazy" decoding="async">
+          <span class="photo-caption gallery-caption">Best-friend energy</span>
+        </button>
+        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="2" aria-label="Open photo 3 of 6">
+          <img class="gallery-image" src="images/3.jpeg" alt="Two friends taking a black-and-white selfie with heart stickers" loading="lazy" decoding="async">
+          <span class="photo-caption gallery-caption">A little bit of magic</span>
+        </button>
+        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="3" aria-label="Open photo 4 of 6">
+          <img class="gallery-image" src="images/4.jpeg" alt="Two friends taking a black-and-white selfie" loading="lazy" decoding="async">
+          <span class="photo-caption gallery-caption">A memory to keep close</span>
+        </button>
+        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="4" aria-label="Open photo 5 of 6">
+          <img class="gallery-image" src="images/5.jpeg" alt="Two friends taking a selfie with a bunny filter" loading="lazy" decoding="async">
+          <span class="photo-caption gallery-caption">One more for the album</span>
+        </button>
+        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="5" aria-label="Open photo 6 of 6">
+          <img class="gallery-image" src="images/6.jpeg" alt="Two friends taking a selfie with a puppy filter" loading="lazy" decoding="async">
+          <span class="photo-caption gallery-caption">To all the days ahead</span>
+        </button>
+      </div>
+      <div class="gallery-controls"><button class="button button-soft" data-gallery-step="-1" data-gallery-name="surprise" aria-label="Previous surprise photo">←</button><span class="gallery-count" id="surprise-count">01 / 06</span><button class="button button-soft" data-gallery-step="1" data-gallery-name="surprise" aria-label="Next surprise photo">→</button></div>
+      <div class="scene-navigation"><button class="text-button" data-go="special-letter">← Back</button><button class="button button-primary" data-go="final-surprise">Next: The finale <span>→</span></button></div>
+    </section>
+
+    <section class="scene finale-scene final-surprise-scene" id="final-surprise" aria-labelledby="final-title">
+      <canvas class="fireworks-canvas" id="fireworks-canvas" aria-hidden="true"></canvas>
+      <div class="final-surprise-decor" aria-hidden="true">
+        <div class="final-surprise-confetti">
+          <i style="--left:4%;--delay:-1s;--hue:44"></i><i style="--left:12%;--delay:-5s;--hue:279"></i>
+          <i style="--left:21%;--delay:-3s;--hue:345"></i><i style="--left:31%;--delay:-8s;--hue:195"></i>
+          <i style="--left:43%;--delay:-2s;--hue:45"></i><i style="--left:56%;--delay:-6s;--hue:318"></i>
+          <i style="--left:67%;--delay:-4s;--hue:188"></i><i style="--left:77%;--delay:-9s;--hue:48"></i>
+          <i style="--left:88%;--delay:-7s;--hue:270"></i><i style="--left:96%;--delay:-3.5s;--hue:350"></i>
+        </div>
+        <div class="final-surprise-balloons">
+          <span class="final-surprise-balloon final-surprise-balloon-gold" style="--left:5%;--delay:-4s"></span>
+          <span class="final-surprise-balloon final-surprise-balloon-lavender" style="--left:17%;--delay:-8s"></span>
+          <span class="final-surprise-balloon final-surprise-balloon-pink" style="--left:77%;--delay:-6s"></span>
+          <span class="final-surprise-balloon final-surprise-balloon-blue" style="--left:91%;--delay:-2s"></span>
+        </div>
+        <span class="final-surprise-float final-surprise-heart" style="--left:8%;--top:30%;--delay:-2s">♥</span>
+        <span class="final-surprise-float final-surprise-heart" style="--left:87%;--top:25%;--delay:-4s">♡</span>
+        <span class="final-surprise-float final-surprise-flower" style="--left:15%;--top:66%;--delay:-1s">❀</span>
+        <span class="final-surprise-float final-surprise-flower" style="--left:82%;--top:68%;--delay:-3s">✿</span>
+        <span class="final-surprise-popper final-surprise-popper-left">🎉</span>
+        <span class="final-surprise-popper final-surprise-popper-right">🎉</span>
+        <span class="final-surprise-streamer final-surprise-streamer-left"></span>
+        <span class="final-surprise-streamer final-surprise-streamer-right"></span>
+        <span class="final-surprise-spark final-surprise-spark-one">✦</span>
+        <span class="final-surprise-spark final-surprise-spark-two">✧</span>
+        <span class="final-surprise-spark final-surprise-spark-three">✦</span>
+        <span class="final-surprise-spark final-surprise-spark-four">✧</span>
+      </div>
+      <div class="final-surprise-content">
+        <div class="final-surprise-copy">
+          <h1 id="final-title" class="final-surprise-title">HAPPY BIRTHDAY NANDHINI! 🎂❤️</h1>
+          <p class="final-surprise-wish">You are my forever bestie, Nandhini! ❤️</p>
+        </div>
+        <div class="final-surprise-panda" role="img" aria-label="A happy Panda Teddy holding a glowing heart">
+          <span class="final-surprise-panda-ear final-surprise-panda-ear-left"></span>
+          <span class="final-surprise-panda-ear final-surprise-panda-ear-right"></span>
+          <span class="final-surprise-panda-body"><i class="final-surprise-panda-belly"></i></span>
+          <span class="final-surprise-panda-arm final-surprise-panda-arm-left"></span>
+          <span class="final-surprise-panda-arm final-surprise-panda-arm-right"></span>
+          <span class="final-surprise-panda-leg final-surprise-panda-leg-left"></span>
+          <span class="final-surprise-panda-leg final-surprise-panda-leg-right"></span>
+          <span class="final-surprise-panda-head">
+            <i class="final-surprise-panda-patch final-surprise-panda-patch-left"><b></b></i>
+            <i class="final-surprise-panda-patch final-surprise-panda-patch-right"><b></b></i>
+            <i class="final-surprise-panda-muzzle"></i>
+            <i class="final-surprise-panda-nose"></i>
+            <i class="final-surprise-panda-smile"></i>
+            <i class="final-surprise-panda-blush final-surprise-panda-blush-left"></i>
+            <i class="final-surprise-panda-blush final-surprise-panda-blush-right"></i>
+          </span>
+          <span class="final-surprise-panda-heart">♥</span>
+          <span class="final-surprise-panda-shadow"></span>
+        </div>
+        <div class="final-surprise-actions">
+          <button class="button button-primary" id="celebrate-again">Celebrate again <span>✦</span></button>
+          <button class="text-button finale-back" data-go="welcome">↺ Start the surprise again</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="scene-portal" id="scene-portal" aria-hidden="true"></div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close photo preview">×</button>
+    <button class="lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Previous photo">←</button>
+    <div class="lightbox-content"><div class="lightbox-photo" id="lightbox-photo"></div><p id="lightbox-caption"></p><span id="lightbox-position"></span></div>
+    <button class="lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Next photo">→</button>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/script.js?v=20261231-module7-continuous-papers-v1"></script>
+  <script src="js/special-letter.js?v=20261231-module8-letter-v5-container-visibility"></script>
+  <script src="js/birthday-effects.js?v=20261230-mixed-quiz"></script>
+</body>
+</html>

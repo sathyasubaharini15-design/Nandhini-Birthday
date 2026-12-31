@@ -1,0 +1,283 @@
+.bday-global-effects {
+  position: fixed;
+  z-index: 4;
+  inset: 74px 0 0;
+  overflow: hidden;
+  isolation: isolate;
+  pointer-events: none;
+  contain: layout paint;
+}
+
+.bday-global-ambience {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bday-global-ambience::before,
+.bday-global-ambience::after {
+  position: absolute;
+  inset: -24%;
+  content: "";
+  pointer-events: none;
+}
+
+.bday-global-ambience::before {
+  background:
+    radial-gradient(ellipse at 18% 25%, rgba(201, 186, 240, .13), transparent 34%),
+    radial-gradient(ellipse at 82% 72%, rgba(231, 199, 124, .11), transparent 38%);
+  animation: bday-ambient-glow 34s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.bday-global-ambience::after {
+  background:
+    radial-gradient(circle, rgba(245, 227, 173, .72) 0 1px, transparent 1.8px),
+    radial-gradient(circle, rgba(201, 186, 240, .64) 0 1px, transparent 1.8px),
+    radial-gradient(circle, rgba(245, 227, 173, .46) 0 1px, transparent 1.8px);
+  background-position: 8% 17%, 74% 33%, 43% 86%;
+  background-size: 137px 149px, 193px 211px, 251px 187px;
+  opacity: .25;
+  animation: bday-dust-drift 46s linear infinite;
+  will-change: transform;
+}
+
+.bday-ambient-butterfly,
+.bday-ambient-petal,
+.bday-ambient-star,
+.bday-finale-heart,
+.bday-shooting-star {
+  position: absolute;
+  display: block;
+}
+
+.bday-ambient-butterfly {
+  top: 21%;
+  left: 0;
+  color: var(--lavender-light);
+  font-size: 20px;
+  filter: drop-shadow(0 0 8px rgba(201, 186, 240, .45));
+  animation: bday-butterfly-cross 29s ease-in-out infinite;
+  will-change: transform;
+}
+
+.bday-ambient-butterfly--two { top: 72%; font-size: 16px; animation-delay: -15s; animation-duration: 34s; }
+.bday-ambient-petal { top: -5%; color: var(--lavender-light); font-size: 15px; opacity: .48; animation: bday-petal-fall 18s linear infinite; }
+.bday-ambient-petal--one { left: 26%; }
+.bday-ambient-petal--two { left: 64%; color: var(--gold-bright); font-size: 12px; animation-delay: -7s; animation-duration: 21s; }
+.bday-ambient-petal--three { left: 86%; animation-delay: -12s; animation-duration: 24s; }
+.bday-ambient-star { color: var(--gold-bright); font-size: 13px; text-shadow: 0 0 9px rgba(245, 227, 173, .75); animation: bday-twinkle 3s ease-in-out infinite; }
+.bday-ambient-star--one { top: 18%; left: 41%; }
+.bday-ambient-star--two { top: 68%; left: 72%; color: var(--lavender-light); animation-delay: -1.2s; }
+.bday-ambient-star--three { top: 45%; left: 17%; font-size: 10px; animation-delay: -2s; }
+
+.bday-shooting-star {
+  top: 9%;
+  left: 0;
+  width: 110px;
+  height: 2px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, transparent, rgba(245, 227, 173, .95));
+  box-shadow: 0 0 9px 1px rgba(245, 227, 173, .58);
+  opacity: 0;
+  transform: translate3d(112vw, 0, 0) rotate(25deg);
+  animation: bday-shooting-star 12s linear infinite;
+  animation-delay: -4s;
+}
+
+.bday-finale-heart {
+  top: -8%;
+  color: var(--gold-bright);
+  font-size: 19px;
+  opacity: 0;
+  text-shadow: 0 0 10px rgba(245, 227, 173, .55);
+  animation: bday-heart-rain 9s linear infinite;
+  animation-play-state: paused;
+}
+
+.bday-finale-heart--lavender { color: var(--lavender-light); font-size: 15px; }
+.bday-global-effects[data-grand-finale="true"] .bday-finale-heart { animation-play-state: running; }
+
+.bday-global-rail {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  bottom: 0;
+  width: clamp(54px, 7vw, 100px);
+  overflow: hidden;
+}
+
+.bday-global-rail--left { left: max(4px, 1vw); }
+.bday-global-rail--right { right: max(4px, 1vw); }
+.bday-fx { position: absolute; display: block; }
+
+.bday-pointer-sparkle {
+  position: fixed;
+  z-index: 45;
+  color: var(--gold-bright);
+  font-size: 14px;
+  line-height: 1;
+  opacity: 0;
+  pointer-events: none;
+  text-shadow: 0 0 10px rgba(245, 227, 173, .8);
+  animation: bday-pointer-twinkle .68s ease-out forwards;
+  will-change: transform, opacity;
+}
+
+.bday-pointer-sparkle--lavender { color: var(--lavender-light); }
+.bday-pointer-sparkle--rose { color: #efb7c9; }
+
+.bday-fx-balloon {
+  bottom: -12%;
+  width: 35px;
+  height: 45px;
+  border-radius: 50% 50% 48% 48%;
+  background: linear-gradient(145deg, var(--gold-bright), var(--gold-deep));
+  box-shadow: inset -6px -5px 10px rgba(5, 10, 25, .2), 0 0 14px rgba(245, 227, 173, .25);
+  animation: bday-balloon-rise 17s linear infinite;
+}
+
+.bday-fx-balloon::before {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 6px;
+  height: 13px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .54);
+  content: "";
+  transform: rotate(25deg);
+}
+
+.bday-fx-balloon::after {
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  width: 1px;
+  height: 26px;
+  background: rgba(201, 186, 240, .7);
+  content: "";
+}
+
+.bday-fx-balloon--lavender { background: linear-gradient(145deg, #ded6f8, #8174aa); }
+.bday-fx-balloon--rose { background: linear-gradient(145deg, #f3c7d7, #ad7396); }
+.bday-fx-balloon--one { left: 8%; animation-delay: -2s; }
+.bday-fx-balloon--two { right: 12%; width: 29px; height: 38px; animation-duration: 20s; animation-delay: -11s; }
+.bday-global-rail--right .bday-fx-balloon--one { left: auto; right: 11%; animation-delay: -9s; }
+.bday-global-rail--right .bday-fx-balloon--two { right: auto; left: 9%; animation-duration: 18s; animation-delay: -4s; }
+
+.bday-fx-cake { top: 18%; left: 18%; font-size: 24px; filter: drop-shadow(0 0 8px rgba(245, 227, 173, .3)); animation: bday-gentle-float 5.2s ease-in-out infinite; }
+.bday-fx-gift { right: 13%; bottom: 18%; font-size: 23px; animation: bday-gentle-float 4.6s ease-in-out infinite reverse; }
+.bday-global-rail--right .bday-fx-cake { right: 13%; left: auto; top: 57%; animation-delay: -2s; }
+.bday-global-rail--right .bday-fx-gift { right: auto; left: 13%; bottom: 38%; animation-delay: -1s; }
+
+.bday-fx-candle { top: 36%; left: 29%; width: 8px; height: 27px; border-radius: 3px; background: repeating-linear-gradient(0deg, #e7c77c 0 5px, #c9baf0 5px 10px); box-shadow: 0 0 10px rgba(245, 227, 173, .22); }
+.bday-fx-candle::before { position: absolute; top: -11px; left: 1px; width: 6px; height: 9px; border-radius: 50% 50% 50% 0; background: #ffe6a3; box-shadow: 0 0 10px 3px rgba(245, 227, 173, .6); content: ""; transform: rotate(-45deg); animation: bday-flame-flicker .45s ease-in-out infinite alternate; }
+.bday-global-rail--right .bday-fx-candle { top: 25%; right: 29%; left: auto; }
+
+.bday-fx-ribbon { top: 42%; left: 35%; width: 24px; height: 86px; border-left: 3px solid rgba(245, 227, 173, .85); border-radius: 50%; animation: bday-ribbon-wave 4.8s ease-in-out infinite; }
+.bday-fx-ribbon::after { position: absolute; inset: 5px -9px -2px 4px; border-right: 2px solid rgba(201, 186, 240, .8); border-radius: 50%; content: ""; }
+.bday-global-rail--right .bday-fx-ribbon { right: 32%; left: auto; color: var(--lavender); animation-delay: -2.2s; }
+
+.bday-fx-popper { top: 71%; left: 12%; font-size: 22px; filter: drop-shadow(0 0 8px rgba(245, 227, 173, .35)); animation: bday-popper-pop 3.8s ease-in-out infinite; }
+.bday-global-rail--right .bday-fx-popper { top: 45%; right: 9%; left: auto; animation-delay: -1.7s; }
+.bday-fx-firework { top: 24%; right: 9%; width: 22px; height: 22px; color: var(--gold-bright); font-size: 22px; text-shadow: 0 0 12px rgba(245, 227, 173, .8); animation: bday-firework-burst 4.4s ease-out infinite; }
+.bday-global-rail--right .bday-fx-firework { top: 69%; right: auto; left: 8%; color: var(--lavender-light); animation-delay: -2.4s; }
+
+.bday-fx-paper { width: 6px; height: 12px; border-radius: 2px; background: var(--gold-bright); animation: bday-paper-drift 4.2s ease-in-out infinite; }
+.bday-fx-paper--a { top: 29%; left: 5%; }
+.bday-fx-paper--b { top: 52%; right: 9%; height: 8px; background: #f3c7d7; animation-delay: -1.2s; }
+.bday-fx-paper--c { bottom: 28%; left: 19%; background: var(--lavender); animation-delay: -2.4s; }
+.bday-fx-paper--d { top: 15%; right: 25%; height: 9px; background: #a7d8ca; animation-delay: -.6s; }
+.bday-global-rail--right .bday-fx-paper { animation-name: bday-paper-drift-reverse; }
+.bday-global-rail--right .bday-fx-paper--a { right: 5%; left: auto; animation-delay: -.8s; }
+.bday-global-rail--right .bday-fx-paper--b { right: auto; left: 8%; animation-delay: -2s; }
+.bday-global-rail--right .bday-fx-paper--c { right: 19%; bottom: 28%; left: auto; animation-delay: -3s; }
+.bday-global-rail--right .bday-fx-paper--d { right: auto; left: 25%; animation-delay: -1.4s; }
+
+.bday-fx-snow { width: 4px; height: 4px; border-radius: 50%; background: #fff6db; box-shadow: 0 0 8px 2px rgba(245, 227, 173, .7); animation: bday-snow-fall 6.5s linear infinite; }
+.bday-fx-snow--a { top: 12%; left: 23%; }
+.bday-fx-snow--b { top: 47%; right: 24%; width: 3px; height: 3px; animation-delay: -3.2s; }
+.bday-fx-snow--c { top: 66%; left: 42%; animation-delay: -4.7s; }
+.bday-global-rail--right .bday-fx-snow--a { right: 23%; left: auto; animation-delay: -2s; }
+.bday-global-rail--right .bday-fx-snow--b { right: auto; left: 24%; animation-delay: -4s; }
+.bday-global-rail--right .bday-fx-snow--c { right: 42%; left: auto; animation-delay: -1.5s; }
+
+.bday-fx-star { top: 81%; left: 12%; color: var(--gold-bright); font-size: 18px; text-shadow: 0 0 11px rgba(245, 227, 173, .8); animation: bday-twinkle 2.4s ease-in-out infinite; }
+.bday-fx-heart { top: 61%; right: 12%; color: #efb7c9; font-size: 18px; animation: bday-gentle-float 4.8s ease-in-out infinite; }
+.bday-fx-flower { top: 11%; right: 17%; color: var(--lavender-light); font-size: 18px; animation: bday-flower-turn 7s linear infinite; }
+.bday-global-rail--right .bday-fx-star { top: 39%; right: 12%; left: auto; color: var(--lavender-light); animation-delay: -1.1s; }
+.bday-global-rail--right .bday-fx-heart { top: 16%; right: auto; left: 12%; animation-delay: -2s; }
+.bday-global-rail--right .bday-fx-flower { top: 87%; right: auto; left: 17%; color: var(--gold-bright); animation-delay: -3s; }
+
+.bday-fx-light { top: 8%; left: 50%; width: 7px; height: 7px; border-radius: 50%; background: var(--gold-bright); box-shadow: 0 0 12px 4px rgba(245, 227, 173, .4); animation: bday-twinkle 1.8s ease-in-out infinite; }
+.bday-global-rail--right .bday-fx-light { top: 91%; left: 45%; background: var(--lavender-light); animation-delay: -.9s; }
+
+.bday-global-effects[data-party-finale="true"]::before {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 22% 30%, rgba(245, 227, 173, .25) 0 2px, transparent 4px 30px, rgba(201, 186, 240, .16) 31px 33px, transparent 35px),
+    radial-gradient(circle at 78% 39%, rgba(201, 186, 240, .25) 0 2px, transparent 4px 38px, rgba(245, 227, 173, .15) 39px 41px, transparent 43px),
+    radial-gradient(circle at 50% 18%, rgba(245, 227, 173, .2) 0 2px, transparent 4px 25px, rgba(201, 186, 240, .14) 26px 28px, transparent 30px);
+  content: "";
+  opacity: .7;
+  animation: bday-finale-glow 2.4s ease-in-out infinite alternate;
+}
+
+.bday-global-effects[data-party-finale="true"] .bday-fx-firework { animation-duration: 1.7s; }
+.bday-global-effects[data-party-finale="true"] .bday-fx-popper { animation-duration: 1.4s; }
+.bday-global-effects.is-page-hidden *,
+.bday-global-effects.is-page-hidden::before,
+.bday-global-effects.is-page-hidden::after,
+.bday-global-effects.is-page-hidden *::before,
+.bday-global-effects.is-page-hidden *::after { animation-play-state: paused !important; }
+
+@keyframes bday-balloon-rise { 0% { opacity: 0; transform: translate3d(0, 0, 0) rotate(-6deg); } 12%,85% { opacity: .82; } 50% { transform: translate3d(9px, -54vh, 0) rotate(7deg); } 100% { opacity: 0; transform: translate3d(-6px, -112vh, 0) rotate(-5deg); } }
+@keyframes bday-ambient-glow { from { transform: translate3d(-2%, -1%, 0) scale(.98); } to { transform: translate3d(2%, 1%, 0) scale(1.02); } }
+@keyframes bday-dust-drift { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-2%, 1%, 0); } }
+@keyframes bday-butterfly-cross { 0% { transform: translate3d(-9vw, 0, 0) rotate(-8deg); } 50% { transform: translate3d(54vw, -24px, 0) rotate(9deg); } 100% { transform: translate3d(112vw, 8px, 0) rotate(-7deg); } }
+@keyframes bday-petal-fall { 0% { opacity: 0; transform: translate3d(0, -4vh, 0) rotate(0); } 12%,75% { opacity: .48; } 100% { opacity: 0; transform: translate3d(8vw, 108vh, 0) rotate(280deg); } }
+@keyframes bday-shooting-star { 0%,72% { opacity: 0; transform: translate3d(112vw, 0, 0) rotate(25deg) scaleX(.12); } 77% { opacity: .92; transform: translate3d(99vw, 4vh, 0) rotate(25deg) scaleX(1); } 90% { opacity: .68; transform: translate3d(52vw, 20vh, 0) rotate(25deg) scaleX(.8); } 100% { opacity: 0; transform: translate3d(-35vw, 38vh, 0) rotate(25deg) scaleX(.12); } }
+@keyframes bday-heart-rain { 0% { opacity: 0; transform: translate3d(0, -5vh, 0) rotate(-12deg) scale(.7); } 12%,82% { opacity: .78; } 100% { opacity: 0; transform: translate3d(24px, 112vh, 0) rotate(24deg) scale(1.1); } }
+@keyframes bday-pointer-twinkle { 0% { opacity: .92; transform: translate3d(0,0,0) rotate(0) scale(.55); } 100% { opacity: 0; transform: translate3d(var(--sparkle-drift-x, 8px),-18px,0) rotate(65deg) scale(1.2); } }
+@keyframes bday-gentle-float { 0%,100% { transform: translateY(0) rotate(-5deg); } 50% { transform: translateY(-11px) rotate(6deg); } }
+@keyframes bday-flame-flicker { from { opacity: .75; transform: rotate(-8deg) scale(.92); } to { opacity: 1; transform: rotate(8deg) scale(1.08); } }
+@keyframes bday-ribbon-wave { 0%,100% { transform: rotate(-9deg) translateY(0); } 50% { transform: rotate(10deg) translateY(-7px); } }
+@keyframes bday-popper-pop { 0%,75%,100% { transform: translateY(0) rotate(-5deg) scale(.92); } 82% { transform: translateY(-12px) rotate(14deg) scale(1.18); } 89% { transform: translateY(1px) rotate(-8deg) scale(1); } }
+@keyframes bday-firework-burst { 0%,60%,100% { opacity: .2; transform: scale(.35) rotate(0); } 72% { opacity: 1; transform: scale(1.2) rotate(35deg); } 84% { opacity: .75; transform: scale(.88) rotate(70deg); } }
+@keyframes bday-paper-drift { 0%,100% { transform: translate3d(-4px, -7px, 0) rotate(0); } 50% { transform: translate3d(17px, 13px, 0) rotate(180deg); } }
+@keyframes bday-paper-drift-reverse { 0%,100% { transform: translate3d(4px, -7px, 0) rotate(0); } 50% { transform: translate3d(-17px, 13px, 0) rotate(-180deg); } }
+@keyframes bday-snow-fall { 0% { opacity: 0; transform: translate3d(0, -8px, 0); } 15%,75% { opacity: .85; } 100% { opacity: 0; transform: translate3d(10px, 72vh, 0); } }
+@keyframes bday-twinkle { 0%,100% { opacity: .38; transform: scale(.78); } 50% { opacity: 1; transform: scale(1.22); } }
+@keyframes bday-flower-turn { 0%,100% { transform: rotate(-15deg) translateY(0); } 50% { transform: rotate(30deg) translateY(-8px); } }
+@keyframes bday-finale-glow { from { opacity: .25; transform: scale(.98); } to { opacity: .78; transform: scale(1.03); } }
+
+@media (max-width: 600px) {
+  .bday-global-rail { width: 27px; opacity: .5; }
+  .bday-global-rail--left { left: 1px; }
+  .bday-global-rail--right { right: 1px; }
+  .bday-fx-balloon { width: 24px; height: 32px; }
+  .bday-fx-balloon--two { width: 20px; height: 27px; }
+  .bday-fx-cake, .bday-fx-gift, .bday-fx-popper { font-size: 17px; }
+  .bday-fx-candle { left: 22%; transform: scale(.8); }
+  .bday-fx-ribbon { left: 25%; transform: scale(.8); }
+  .bday-fx-firework { font-size: 17px; }
+  .bday-fx-paper { width: 4px; height: 9px; }
+  .bday-ambient-butterfly { font-size: 14px; }
+  .bday-ambient-petal { font-size: 11px; }
+  .bday-finale-heart { font-size: 15px; }
+  .bday-pointer-sparkle { font-size: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bday-global-ambience { display: none; }
+  .bday-pointer-sparkle { display: none; }
+  .bday-global-effects *, .bday-global-effects::before, .bday-global-effects *::before, .bday-global-effects *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
