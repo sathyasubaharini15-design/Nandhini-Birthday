@@ -9,13 +9,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261231-module7-continuous-papers-v1">
-  <link rel="stylesheet" href="css/gift-panda.css?v=20261231-module3-panda-v1">
-  <link rel="stylesheet" href="css/surprise-gallery.css?v=20261231-module9-photo-gallery-v1">
-  <link rel="stylesheet" href="css/final-surprise.css?v=20261231-module10-finale-v2">
-  <link rel="stylesheet" href="css/special-letter.css?v=20261231-module8-letter-v5-container-visibility">
-  <link rel="stylesheet" href="css/birthday-effects.css?v=20261230-mixed-quiz">
-  <link rel="stylesheet" href="css/surprise-opening.css?v=20261231-opening-v1">
+  <script>
+    (() => {
+      const isGithubPagesProject = location.pathname === "/Nandhini-Birthday"
+        || location.pathname.startsWith("/Nandhini-Birthday/");
+      window.birthdayRootAssetLayout = isGithubPagesProject;
+      const stylesheetDirectory = isGithubPagesProject ? "" : "css/";
+      const stylesheets = [
+        "style.css?v=20261231-module7-continuous-papers-v1",
+        "gift-panda.css?v=20261231-module3-panda-v1",
+        "surprise-gallery.css?v=20261231-module9-photo-gallery-v1",
+        "final-surprise.css?v=20261231-module10-finale-v2",
+        "special-letter.css?v=20261231-module8-letter-v5-container-visibility",
+        "birthday-effects.css?v=20261230-mixed-quiz",
+        "surprise-opening.css?v=20261231-opening-v1"
+      ];
+      document.write(stylesheets.map((file) => `<link rel="stylesheet" href="${stylesheetDirectory}${file}">`).join(""));
+    })();
+  </script>
 </head>
 <body class="surprise-opening-active">
   <div class="page-glow page-glow-one" aria-hidden="true"></div>
@@ -176,7 +187,7 @@
       <div class="memory-album" aria-label="Birthday memories slideshow">
         <button class="memory-arrow" type="button" data-memory-step="-1" aria-label="Previous photo">←</button>
         <figure class="memory-frame" id="memory-frame">
-          <img id="memory-photo" src="assets/images/1.jpeg" alt="Birthday memory 1 of 21">
+          <img id="memory-photo" alt="Birthday memory 1 of 21">
         </figure>
         <button class="memory-arrow" type="button" data-memory-step="1" aria-label="Next photo">→</button>
       </div>
@@ -318,7 +329,7 @@
             <textarea id="quiz-reflection-answer" rows="4" maxlength="1000" placeholder="Write from your heart..."></textarea>
             <p class="quiz-reflection-feedback" id="quiz-reflection-feedback" aria-live="polite" hidden>Thank you for sharing that with me! 💗</p>
           </div>
-          <p class="quiz-empty" id="quiz-empty">Add your questions and answer choices in <code>js/script.js</code> to play.</p>
+          <p class="quiz-empty" id="quiz-empty">Add your questions and answer choices in <code id="quiz-source-path">js/script.js</code> to play.</p>
         </div>
         <div class="quiz-result" id="quiz-result" aria-live="polite"><div class="quiz-result-hearts" aria-hidden="true"><span>♡</span><span>♥</span><span>✦</span><span>♡</span><span>✧</span></div><span class="quiz-result-star">✦</span><h3 id="quiz-result-title">Beautifully done!</h3><p id="quiz-result-copy"></p><button class="button button-soft" id="quiz-retry">Play this category again</button></div>
         <div class="quiz-actions"><button class="button button-primary" id="quiz-next" disabled>Next question <span>→</span></button></div>
@@ -368,7 +379,7 @@
         </div>
         <div class="music-notes" aria-hidden="true"><span>♪</span><span>♫</span><span>♬</span><span>♪</span></div>
         <div class="music-controls"><button class="button button-primary" id="music-play">▶ Play</button><button class="button button-soft" id="music-pause" disabled>Ⅱ Pause</button><label class="button button-soft file-picker">Choose audio file<input type="file" id="audio-upload" accept="audio/*,video/mp4,.mp4,.m4a"></label></div>
-        <audio id="birthday-audio" preload="none" src="assets/Audio/birthday%20audio%201.mp4"></audio>
+        <audio id="birthday-audio" preload="none"></audio>
         <p class="soft-note">Choose an audio file from your device to play a different song.</p>
       </div>
       <div class="scene-navigation"><button class="text-button" data-go="quiz">← Back</button><button class="button button-primary" data-go="cake">Next: Make a wish <span>→</span></button></div>
@@ -547,27 +558,27 @@
       </div>
       <div class="surprise-grid gallery-grid" id="surprise-grid" aria-label="Surprise photo gallery">
         <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="0" aria-label="Open photo 1 of 6">
-          <img class="gallery-image" src="images/1.jpeg" alt="Two friends taking a selfie with a heart filter" loading="lazy" decoding="async">
+          <img class="gallery-image" data-local-src="images/1.jpeg" data-github-src="12.jpeg" alt="Two friends taking a selfie with a heart filter" loading="lazy" decoding="async">
           <span class="photo-caption gallery-caption">Our favorite kind of day</span>
         </button>
         <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="1" aria-label="Open photo 2 of 6">
-          <img class="gallery-image" src="images/2.jpeg" alt="Two friends taking a selfie with a playful bubble filter" loading="lazy" decoding="async">
+          <img class="gallery-image" data-local-src="images/2.jpeg" data-github-src="11.jpeg" alt="Two friends taking a selfie with a playful bubble filter" loading="lazy" decoding="async">
           <span class="photo-caption gallery-caption">Best-friend energy</span>
         </button>
         <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="2" aria-label="Open photo 3 of 6">
-          <img class="gallery-image" src="images/3.jpeg" alt="Two friends taking a black-and-white selfie with heart stickers" loading="lazy" decoding="async">
+          <img class="gallery-image" data-local-src="images/3.jpeg" data-github-src="13.jpeg" alt="Two friends taking a black-and-white selfie with heart stickers" loading="lazy" decoding="async">
           <span class="photo-caption gallery-caption">A little bit of magic</span>
         </button>
         <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="3" aria-label="Open photo 4 of 6">
-          <img class="gallery-image" src="images/4.jpeg" alt="Two friends taking a black-and-white selfie" loading="lazy" decoding="async">
+          <img class="gallery-image" data-local-src="images/4.jpeg" data-github-src="14.jpeg" alt="Two friends taking a black-and-white selfie" loading="lazy" decoding="async">
           <span class="photo-caption gallery-caption">A memory to keep close</span>
         </button>
         <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="4" aria-label="Open photo 5 of 6">
-          <img class="gallery-image" src="images/5.jpeg" alt="Two friends taking a selfie with a bunny filter" loading="lazy" decoding="async">
+          <img class="gallery-image" data-local-src="images/5.jpeg" data-github-src="19.jpeg" alt="Two friends taking a selfie with a bunny filter" loading="lazy" decoding="async">
           <span class="photo-caption gallery-caption">One more for the album</span>
         </button>
         <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="5" aria-label="Open photo 6 of 6">
-          <img class="gallery-image" src="images/6.jpeg" alt="Two friends taking a selfie with a puppy filter" loading="lazy" decoding="async">
+          <img class="gallery-image" data-local-src="images/6.jpeg" data-github-src="images/6.jpeg" alt="Two friends taking a selfie with a puppy filter" loading="lazy" decoding="async">
           <span class="photo-caption gallery-caption">To all the days ahead</span>
         </button>
       </div>
@@ -645,8 +656,16 @@
     <button class="lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Next photo">→</button>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="js/script.js?v=20261231-module7-continuous-papers-v1"></script>
-  <script src="js/special-letter.js?v=20261231-module8-letter-v5-container-visibility"></script>
-  <script src="js/birthday-effects.js?v=20261230-mixed-quiz"></script>
+  <script>
+    (() => {
+      const scriptDirectory = window.birthdayRootAssetLayout ? "" : "js/";
+      const scripts = [
+        "script.js?v=20261231-module7-continuous-papers-v1",
+        "special-letter.js?v=20261231-module8-letter-v5-container-visibility",
+        "birthday-effects.js?v=20261230-mixed-quiz"
+      ];
+      document.write(scripts.map((file) => `<script src="${scriptDirectory}${file}"><\/script>`).join(""));
+    })();
+  </script>
 </body>
 </html>
