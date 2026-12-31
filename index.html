@@ -18,7 +18,7 @@
       const stylesheets = [
         "style.css?v=20261231-module7-continuous-papers-v1",
         "gift-panda.css?v=20261231-module3-panda-v1",
-        "surprise-gallery.css?v=20261231-module9-photo-gallery-v1",
+        "surprise-gallery.css?v=20261231-module9-video-v2",
         "final-surprise.css?v=20261231-module10-finale-v2",
         "special-letter.css?v=20261231-module8-letter-v5-container-visibility",
         "birthday-effects.css?v=20261230-mixed-quiz",
@@ -554,35 +554,16 @@
       <div class="section-heading">
         <p class="eyebrow">09 / MORE OF US</p>
         <h2 id="gallery-title">The surprise <em>gallery</em></h2>
-        <p>Six favorite moments, gathered in one place.</p>
+        <p>A little video memory, saved just for you.</p>
       </div>
-      <div class="surprise-grid gallery-grid" id="surprise-grid" aria-label="Surprise photo gallery">
-        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="0" aria-label="Open photo 1 of 6">
-          <img class="gallery-image" data-local-src="images/1.jpeg" data-github-src="12.jpeg" alt="Two friends taking a selfie with a heart filter" loading="lazy" decoding="async">
-          <span class="photo-caption gallery-caption">Our favorite kind of day</span>
-        </button>
-        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="1" aria-label="Open photo 2 of 6">
-          <img class="gallery-image" data-local-src="images/2.jpeg" data-github-src="11.jpeg" alt="Two friends taking a selfie with a playful bubble filter" loading="lazy" decoding="async">
-          <span class="photo-caption gallery-caption">Best-friend energy</span>
-        </button>
-        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="2" aria-label="Open photo 3 of 6">
-          <img class="gallery-image" data-local-src="images/3.jpeg" data-github-src="13.jpeg" alt="Two friends taking a black-and-white selfie with heart stickers" loading="lazy" decoding="async">
-          <span class="photo-caption gallery-caption">A little bit of magic</span>
-        </button>
-        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="3" aria-label="Open photo 4 of 6">
-          <img class="gallery-image" data-local-src="images/4.jpeg" data-github-src="14.jpeg" alt="Two friends taking a black-and-white selfie" loading="lazy" decoding="async">
-          <span class="photo-caption gallery-caption">A memory to keep close</span>
-        </button>
-        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="4" aria-label="Open photo 5 of 6">
-          <img class="gallery-image" data-local-src="images/5.jpeg" data-github-src="19.jpeg" alt="Two friends taking a selfie with a bunny filter" loading="lazy" decoding="async">
-          <span class="photo-caption gallery-caption">One more for the album</span>
-        </button>
-        <button class="photo-card surprise-photo gallery-card" data-gallery="surprise" data-index="5" aria-label="Open photo 6 of 6">
-          <img class="gallery-image" data-local-src="images/6.jpeg" data-github-src="images/6.jpeg" alt="Two friends taking a selfie with a puppy filter" loading="lazy" decoding="async">
-          <span class="photo-caption gallery-caption">To all the days ahead</span>
-        </button>
+      <div class="surprise-grid gallery-grid" id="surprise-grid" aria-label="Birthday video">
+        <div class="gallery-video-frame">
+          <video class="gallery-video" controls preload="metadata" playsinline aria-label="A birthday video memory">
+            <source src="assets/Video/1.mp4" type="video/mp4">
+            Your browser does not support MP4 video playback.
+          </video>
+        </div>
       </div>
-      <div class="gallery-controls"><button class="button button-soft" data-gallery-step="-1" data-gallery-name="surprise" aria-label="Previous surprise photo">←</button><span class="gallery-count" id="surprise-count">01 / 06</span><button class="button button-soft" data-gallery-step="1" data-gallery-name="surprise" aria-label="Next surprise photo">→</button></div>
       <div class="scene-navigation"><button class="text-button" data-go="special-letter">← Back</button><button class="button button-primary" data-go="final-surprise">Next: The finale <span>→</span></button></div>
     </section>
 
